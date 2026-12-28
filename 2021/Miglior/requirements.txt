@@ -1,4 +1,4 @@
-Brotli==1.2.0
+Brotli==1.2.1
 click==8.0.1
 dash==2.15.0
 dash-core-components==2.0.0
